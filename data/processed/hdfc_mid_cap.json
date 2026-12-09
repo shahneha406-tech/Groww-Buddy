@@ -2,12 +2,12 @@
   "scheme_id": "hdfc_mid_cap",
   "scheme_name": "HDFC Mid Cap Fund Direct Growth",
   "url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
-  "scrape_date": "2026-12-08",
+  "scrape_date": "2026-12-09",
   "category": "Equity",
   "risk_level": "Very High",
   "benchmark_name": "NIFTY Midcap 150 Total Return Index",
-  "nav": 233.531,
-  "nav_date": "07-Dec-2026",
+  "nav": 234.93,
+  "nav_date": "09-Dec-2026",
   "expense_ratio": "0.73",
   "exit_load": "Exit load of 1% if redeemed within 1 year.",
   "aum": 100687.07,
@@ -33,10 +33,44 @@
       ]
     },
     {
-      "name": "Dhruv Muchhal",
-      "education": "Mr. Dhruv has done B.Com, CA and CFA",
-      "experience": "Prior to joining HDFC MF,he has worked with Motilal Oswal Financial Services Ltd., Goldman Sachs, CRISIL Global Research & Analytics and Deloitte Haskins & Sells",
-      "managed_since": "2023-06-21",
+      "name": "Bhagyesh Kagalkar",
+      "education": "Mr. Kagalkar is a B.E. (Production) and MMS (Finance)",
+      "experience": "Prior to joining HDFC Asset Management Company Limited, he has worked with Dolat Capital Markets Ltd., India Infoline Ltd., Sun Engineering Ltd., Al Ahlia Portfolio Securities Co., IIT Investrust.",
+      "managed_since": "2026-08-25",
+      "funds_managed": [
+        "HDFC Flexi Cap Direct Plan Growth",
+        "HDFC Focused Fund Direct Growth",
+        "HDFC Infrastructure Fund Direct Growth",
+        "HDFC Conservative Hybrid Fund Direct Growth",
+        "HDFC Mid Cap Fund Direct Growth",
+        "HDFC Equity Savings Direct Plan Growth",
+        "HDFC Multi Asset Allocation Fund Direct Growth",
+        "HDFC Aggressive Hybrid Fund Direct Plan Growth",
+        "HDFC Large Cap Fund Direct Growth",
+        "HDFC Large & Mid Cap Fund Direct Growth",
+        "HDFC Small Cap Fund Direct Growth",
+        "HDFC Dividend Yield Fund Direct Growth",
+        "HDFC Housing Opportunities Fund Direct Growth",
+        "HDFC Multi Asset Active FoF Direct Growth",
+        "HDFC Banking & Financial Services Fund Direct Growth",
+        "HDFC Multi Cap Fund Direct Growth",
+        "HDFC Business Cycle Fund Direct Growth",
+        "HDFC MNC Fund Direct Growth",
+        "HDFC Defence Fund Direct Growth",
+        "HDFC Consumption Fund Direct Growth",
+        "HDFC Transportation and Logistics Fund Direct Growth",
+        "HDFC Technology Fund Direct Growth",
+        "HDFC Pharma And Healthcare Fund Direct Growth",
+        "HDFC Manufacturing Fund Direct Growth",
+        "HDFC Innovation Fund Direct Growth",
+        "HDFC Gold Silver Passive FoF Direct Growth"
+      ]
+    },
+    {
+      "name": "Gopal Agrawal",
+      "education": "Mr.Agrawal is a B.E and MBM.",
+      "experience": "Prior to joining HDFC Mutual Fund he has worked with DSP Mutual Fund, Tata AMC, Mirae Asset Mutual Fund ,SBI Mutual Fund, Kotak Securities, HDFC Securities, IDBI Capital, UTI Securities and IPCL.",
+      "managed_since": "2026-08-31",
       "funds_managed": [
         "HDFC Flexi Cap Direct Plan Growth",
         "HDFC Value Fund Direct Plan Growth",
@@ -57,14 +91,20 @@
         "HDFC Short Term Fund Direct Plan Growth",
         "HDFC ELSS Tax Saver Fund Direct Plan Growth",
         "HDFC Large Cap Fund Direct Growth",
+        "H SIF Hybrid Long Short Fund Direct Growth",
+        "H SIF Equity Ex Top 100 Long Short Fund Direct Growth",
         "HDFC Credit Risk Fund Direct Growth",
         "HDFC Banking and PSU Debt Fund Direct Growth",
         "HDFC Arbitrage Fund Direct Growth",
         "HDFC Large & Mid Cap Fund Direct Growth",
+        "HDFC Small Cap Fund Direct Growth",
         "HDFC Ultra Short Term Fund Direct Growth",
         "HDFC Liquid Direct Plan Growth",
-        "HDFC Overnight Fund Direct Growth",
         "HDFC Money Market Fund Direct Growth",
+        "HDFC Retirement Fund Equity Plan Direct Growth",
+        "HDFC Retirement Fund Hybrid Equity Plan Direct Growth",
+        "HDFC Retirement Fund Hybrid Debt Plan Direct Growth",
+        "HDFC Dividend Yield Fund Direct Growth",
         "HDFC Housing Opportunities Fund Direct Growth",
         "HDFC Banking & Financial Services Fund Direct Growth",
         "HDFC Multi Cap Fund Direct Growth",
@@ -739,15 +779,15 @@
     },
     {
       "question": "What kind of returns does HDFC Mid Cap Fund Direct Growth provide?",
-      "answer": "The HDFC Mid Cap Fund Direct Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 19.81% since its inception."
+      "answer": "The HDFC Mid Cap Fund Direct Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 19.84% since its inception."
     },
     {
       "question": "How much expense ratio is charged by HDFC Mid Cap Fund Direct Growth?",
-      "answer": "The term Expense Ratio used for HDFC Mid Cap Fund Direct Growth or any other mutual fund is the annual charges one needs to pay to the Mutual Fund company for managing your investments in that fund. The Expense Ratio of HDFC Mid Cap Fund Direct Growth is 0.73% as of 08 Dec 2026..."
+      "answer": "The term Expense Ratio used for HDFC Mid Cap Fund Direct Growth or any other mutual fund is the annual charges one needs to pay to the Mutual Fund company for managing your investments in that fund. The Expense Ratio of HDFC Mid Cap Fund Direct Growth is 0.73% as of 09 Dec 2026..."
     },
     {
       "question": "What is the AUM of HDFC Mid Cap Fund Direct Growth?",
-      "answer": "The AUM, short for Assets Under Management of HDFC Mid Cap Fund Direct Growth is ₹1,00,687.07Cr as of 08 Dec 2026."
+      "answer": "The AUM, short for Assets Under Management of HDFC Mid Cap Fund Direct Growth is ₹1,00,687.07Cr as of 09 Dec 2026."
     },
     {
       "question": "How to Redeem HDFC Mid Cap Fund Direct Growth?",
@@ -759,7 +799,7 @@
     },
     {
       "question": "What is the NAV of HDFC Mid Cap Fund Direct Growth?",
-      "answer": "The NAV of HDFC Mid Cap Fund Direct Growth is ₹233.53 as of 07 Dec 2026."
+      "answer": "The NAV of HDFC Mid Cap Fund Direct Growth is ₹234.93 as of 09 Dec 2026."
     },
     {
       "question": "What is the PE and PB ratio of HDFC Mid Cap Fund Direct Growth?",
