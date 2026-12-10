@@ -10,9 +10,9 @@
 - **Lock-in Period**: None
 
 ## Fund Metrics
-- **Current NAV**: ₹157.902 (as of 09-Dec-2026)
+- **Current NAV**: ₹156.531 (as of 10-Dec-2026)
 - **Expense Ratio**: 0.79%
-- **Assets Under Management (AUM)**: ₹38,960.36 Cr
+- **Assets Under Management (AUM)**: ₹40,825.89 Cr
 - **Minimum Investment (Lumpsum)**: ₹100
 - **Minimum SIP Investment**: ₹100
 - **Exit Load**: Exit load of 1% if redeemed within 1 year
@@ -48,109 +48,109 @@ The scheme seeks to provide long-term capital appreciation /income by investing 
 ## Top Holdings
 | Company | Sector | Nature | Instrument | Rating | Allocation (%) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| Repo | Unspecified | CASH | Repo | N/A | 9.97% |
-| Firstsource Solutions Ltd | Industrials | EQUITY | Equity | N/A | 4.41% |
-| Aster DM Healthcare Ltd | Healthcare | EQUITY | Equity | N/A | 3.45% |
-| Gabriel India Ltd | Consumer Discretionary | EQUITY | Equity | N/A | 3.36% |
-| Bank Of Baroda | Financial | EQUITY | Equity | N/A | 2.87% |
-| eClerx Services Ltd | Technology | EQUITY | Equity | N/A | 2.62% |
-| PVR Ltd | Consumer Discretionary | EQUITY | Equity | N/A | 2.21% |
-| Indian Bank | Financial | EQUITY | Equity | N/A | 2.15% |
-| Krishna Institute Of Medical Sciences Ltd | Healthcare | EQUITY | Equity | N/A | 2.01% |
-| Eris Lifesciences Ltd | Healthcare | EQUITY | Equity | N/A | 1.92% |
-| Pearl Global Industries Ltd | Consumer Discretionary | EQUITY | Equity | N/A | 1.87% |
-| The Great Eastern Shipping Company Ltd | Energy & Utilities | EQUITY | Equity | N/A | 1.85% |
-| Home First Finance Company India Ltd | Financial | EQUITY | Equity | N/A | 1.84% |
-| Apar Industries Ltd | Diversified | EQUITY | Equity | N/A | 1.81% |
-| The Federal Bank Ltd | Financial | EQUITY | Equity | N/A | 1.81% |
-| Vijaya Diagnostic Centre Ltd | Healthcare | EQUITY | Equity | N/A | 1.71% |
-| Chalet Hotels Ltd | Consumer Discretionary | EQUITY | Equity | N/A | 1.64% |
-| Kalpataru Power Transmission Ltd | Industrials | EQUITY | Equity | N/A | 1.59% |
-| Sudarshan Chemical Industries Ltd | Materials | EQUITY | Equity | N/A | 1.48% |
-| City Union Bank Ltd | Financial | EQUITY | Equity | N/A | 1.47% |
-| Suprajit Engineering Ltd | Consumer Discretionary | EQUITY | Equity | N/A | 1.44% |
-| Akzo Nobel India Ltd | Materials | EQUITY | Equity | N/A | 1.3% |
-| Timken India Ltd | Industrials | EQUITY | Equity | N/A | 1.29% |
-| Dodla Dairy Ltd | Consumer Staples | EQUITY | Equity | N/A | 1.26% |
-| Godrej Consumer Products Ltd | Consumer Staples | EQUITY | Equity | N/A | 1.24% |
-| Aditya Vision Ltd | Consumer Discretionary | EQUITY | Equity | N/A | 1.24% |
-| Power Mech Projects Ltd | Industrials | EQUITY | Equity | N/A | 1.22% |
-| Zensar Technologies Ltd | Technology | EQUITY | Equity | N/A | 1.19% |
-| LG Balakrishnan & Brothers Ltd | Industrials | EQUITY | Equity | N/A | 1.19% |
-| Vardhman Textiles Ltd | Consumer Discretionary | EQUITY | Equity | N/A | 1.17% |
-| Sonata Software Ltd | Technology | EQUITY | Equity | N/A | 1.16% |
-| Redington Ltd | Technology | EQUITY | Equity | N/A | 1.14% |
-| Blue Dart Express Ltd | Industrials | EQUITY | Equity | N/A | 1.11% |
-| Voltamp Transformers Ltd | Industrials | EQUITY | Equity | N/A | 1.07% |
-| Tega Industries Ltd | Industrials | EQUITY | Equity | N/A | 1.01% |
-| Transport Corporation Of India Ltd | Industrials | EQUITY | Equity | N/A | 1.01% |
-| Indigo Paints Ltd | Materials | EQUITY | Equity | N/A | 0.99% |
+| Repo | Unspecified | CASH | Repo | N/A | 8.99% |
+| Firstsource Solutions Ltd | Industrials | EQUITY | Equity | N/A | 4% |
+| Aster DM Healthcare Ltd | Healthcare | EQUITY | Equity | N/A | 3.7% |
+| Gabriel India Ltd | Consumer Discretionary | EQUITY | Equity | N/A | 3.41% |
+| Bank Of Baroda | Financial | EQUITY | Equity | N/A | 3.25% |
+| eClerx Services Ltd | Technology | EQUITY | Equity | N/A | 2.42% |
+| PVR Ltd | Consumer Discretionary | EQUITY | Equity | N/A | 2.32% |
+| Indian Bank | Financial | EQUITY | Equity | N/A | 2.28% |
+| Pearl Global Industries Ltd | Consumer Discretionary | EQUITY | Equity | N/A | 2.28% |
+| Krishna Institute Of Medical Sciences Ltd | Healthcare | EQUITY | Equity | N/A | 2.13% |
+| Eris Lifesciences Ltd | Healthcare | EQUITY | Equity | N/A | 2.07% |
+| The Federal Bank Ltd | Financial | EQUITY | Equity | N/A | 1.92% |
+| Vijaya Diagnostic Centre Ltd | Healthcare | EQUITY | Equity | N/A | 1.78% |
+| Home First Finance Company India Ltd | Financial | EQUITY | Equity | N/A | 1.74% |
+| The Great Eastern Shipping Company Ltd | Energy & Utilities | EQUITY | Equity | N/A | 1.73% |
+| Chalet Hotels Ltd | Consumer Discretionary | EQUITY | Equity | N/A | 1.66% |
+| Apar Industries Ltd | Industrials | EQUITY | Equity | N/A | 1.54% |
+| Sudarshan Chemical Industries Ltd | Materials | EQUITY | Equity | N/A | 1.54% |
+| Kalpataru Power Transmission Ltd | Industrials | EQUITY | Equity | N/A | 1.51% |
+| City Union Bank Ltd | Financial | EQUITY | Equity | N/A | 1.5% |
+| Timken India Ltd | Industrials | EQUITY | Equity | N/A | 1.34% |
+| Suprajit Engineering Ltd | Consumer Discretionary | EQUITY | Equity | N/A | 1.33% |
+| Godrej Consumer Products Ltd | Consumer Staples | EQUITY | Equity | N/A | 1.33% |
+| Power Mech Projects Ltd | Industrials | EQUITY | Equity | N/A | 1.32% |
+| Dodla Dairy Ltd | Consumer Staples | EQUITY | Equity | N/A | 1.31% |
+| Akzo Nobel India Ltd | Materials | EQUITY | Equity | N/A | 1.26% |
+| Aditya Vision Ltd | Consumer Discretionary | EQUITY | Equity | N/A | 1.21% |
+| Vardhman Textiles Ltd | Consumer Discretionary | EQUITY | Equity | N/A | 1.21% |
+| Blue Dart Express Ltd | Industrials | EQUITY | Equity | N/A | 1.2% |
+| Fiem Industries Ltd | Consumer Discretionary | EQUITY | Equity | N/A | 1.16% |
+| Zensar Technologies Ltd | Technology | EQUITY | Equity | N/A | 1.13% |
+| JK Tyre & Industries Ltd | Consumer Discretionary | EQUITY | Equity | N/A | 1.12% |
+| Sonata Software Ltd | Technology | EQUITY | Equity | N/A | 1.12% |
+| Redington Ltd | Technology | EQUITY | Equity | N/A | 1.09% |
+| LG Balakrishnan & Brothers Ltd | Consumer Discretionary | EQUITY | Equity | N/A | 1.08% |
+| UTI Asset Management Company Ltd | Financial | EQUITY | Equity | N/A | 1.05% |
+| Mahindra CIE Automotive Ltd | Consumer Discretionary | EQUITY | Equity | N/A | 1.04% |
+| Vishal Mega Mart Ltd. | Consumer Discretionary | EQUITY | Equity | N/A | 1% |
 | NRB Bearings Ltd | Industrials | EQUITY | Equity | N/A | 0.99% |
-| UTI Asset Management Company Ltd | Financial | EQUITY | Equity | N/A | 0.99% |
-| Mahindra CIE Automotive Ltd | Consumer Discretionary | EQUITY | Equity | N/A | 0.98% |
-| Fiem Industries Ltd | Consumer Discretionary | EQUITY | Equity | N/A | 0.98% |
-| VRL Logistics Ltd | Industrials | EQUITY | Equity | N/A | 0.96% |
-| Equitas Small Finance Bank Ltd | Financial | EQUITY | Equity | N/A | 0.94% |
-| Shoppers Stop Ltd | Consumer Discretionary | EQUITY | Equity | N/A | 0.94% |
-| JK Tyre & Industries Ltd | Consumer Discretionary | EQUITY | Equity | N/A | 0.94% |
-| Sharda Cropchem Ltd | Materials | EQUITY | Equity | N/A | 0.93% |
-| Kirloskar Ferrous Industries Ltd | Materials | EQUITY | Equity | N/A | 0.89% |
-| Vishal Mega Mart Ltd. | Consumer Staples | EQUITY | Equity | N/A | 0.89% |
-| Fortis Healthcare Ltd | Healthcare | EQUITY | Equity | N/A | 0.87% |
-| Lumax Industries Ltd | Consumer Discretionary | EQUITY | Equity | N/A | 0.79% |
-| Chambal Fertilisers & Chemicals Ltd | Materials | EQUITY | Equity | N/A | 0.78% |
-| DHFL VYSYA HOUSING FINANCE LIMITED EQ | Financial | EQUITY | Equity | N/A | 0.78% |
-| Usha Martin Ltd | Materials | EQUITY | Equity | N/A | 0.77% |
-| SKF India (Industrial) Ltd | Industrials | EQUITY | Equity | N/A | 0.67% |
-| Tata Steel Ltd | Materials | EQUITY | Equity | N/A | 0.66% |
-| GMM Pfaudler Ltd | Industrials | EQUITY | Equity | N/A | 0.66% |
-| Vedant Fashions Ltd | Consumer Discretionary | EQUITY | Equity | N/A | 0.63% |
-| Unichem Laboratories Ltd | Healthcare | EQUITY | Equity | N/A | 0.62% |
-| Redtape Ltd | Consumer Discretionary | EQUITY | Equity | N/A | 0.6% |
-| Mastek Ltd | Technology | EQUITY | Equity | N/A | 0.58% |
-| Wakefit Innovations Ltd. | Consumer Discretionary | EQUITY | Equity | N/A | 0.56% |
-| The Anup Engineering Ltd | Industrials | EQUITY | Equity | N/A | 0.5% |
+| VRL Logistics Ltd | Industrials | EQUITY | Equity | N/A | 0.97% |
+| Voltamp Transformers Ltd | Industrials | EQUITY | Equity | N/A | 0.96% |
+| Shoppers Stop Ltd | Consumer Discretionary | EQUITY | Equity | N/A | 0.95% |
+| Indigo Paints Ltd | Materials | EQUITY | Equity | N/A | 0.93% |
+| Sharda Cropchem Ltd | Materials | EQUITY | Equity | N/A | 0.91% |
+| Tega Industries Ltd | Industrials | EQUITY | Equity | N/A | 0.91% |
+| Fortis Healthcare Ltd | Healthcare | EQUITY | Equity | N/A | 0.9% |
+| Equitas Small Finance Bank Ltd | Financial | EQUITY | Equity | N/A | 0.87% |
+| Lumax Industries Ltd | Consumer Discretionary | EQUITY | Equity | N/A | 0.85% |
+| Usha Martin Ltd | Materials | EQUITY | Equity | N/A | 0.85% |
+| Transport Corporation Of India Ltd | Industrials | EQUITY | Equity | N/A | 0.8% |
+| Chambal Fertilisers & Chemicals Ltd | Materials | EQUITY | Equity | N/A | 0.77% |
+| DHFL VYSYA HOUSING FINANCE LIMITED EQ | Financial | EQUITY | Equity | N/A | 0.77% |
+| Kirloskar Ferrous Industries Ltd | Materials | EQUITY | Equity | N/A | 0.74% |
+| SKF India (Industrial) Ltd | Industrials | EQUITY | Equity | N/A | 0.68% |
+| GMM Pfaudler Ltd | Industrials | EQUITY | Equity | N/A | 0.68% |
+| Tata Steel Ltd | Materials | EQUITY | Equity | N/A | 0.63% |
+| The Anup Engineering Ltd | Industrials | EQUITY | Equity | N/A | 0.63% |
+| Vedant Fashions Ltd | Consumer Discretionary | EQUITY | Equity | N/A | 0.59% |
+| Unichem Laboratories Ltd | Healthcare | EQUITY | Equity | N/A | 0.58% |
+| Redtape Ltd | Consumer Discretionary | EQUITY | Equity | N/A | 0.57% |
+| Mastek Ltd | Technology | EQUITY | Equity | N/A | 0.56% |
+| Wakefit Innovations Ltd. | Consumer Discretionary | EQUITY | Equity | N/A | 0.54% |
 | Bajaj Consumer Care Ltd | Consumer Staples | EQUITY | Equity | N/A | 0.48% |
-| GNA Axles Ltd | Consumer Discretionary | EQUITY | Equity | N/A | 0.45% |
+| Gateway Distriparks Ltd | Industrials | EQUITY | Equity | N/A | 0.44% |
 | Bajaj Electricals Ltd | Consumer Discretionary | EQUITY | Equity | N/A | 0.43% |
-| Ion Exchange (India) Ltd | Industrials | EQUITY | Equity | N/A | 0.42% |
-| KEC International Ltd | Diversified | EQUITY | Equity | N/A | 0.42% |
-| PNC Infratech Ltd | Industrials | EQUITY | Equity | N/A | 0.42% |
-| SKF India Ltd | Industrials | EQUITY | Equity | N/A | 0.4% |
-| Awfis Space Solutions Ltd. | Industrials | EQUITY | Equity | N/A | 0.4% |
-| Gateway Distriparks Ltd | Industrials | EQUITY | Equity | N/A | 0.37% |
+| Awfis Space Solutions Ltd. | Industrials | EQUITY | Equity | N/A | 0.43% |
+| Paras Healthcare Ltd. | Healthcare | EQUITY | Equity | N/A | 0.42% |
+| GNA Axles Ltd | Consumer Discretionary | EQUITY | Equity | N/A | 0.41% |
+| PNC Infratech Ltd | Industrials | EQUITY | Equity | N/A | 0.39% |
+| SKF India Ltd | Industrials | EQUITY | Equity | N/A | 0.39% |
+| Jupiter Life Line Hospitals Ltd. | Healthcare | EQUITY | Equity | N/A | 0.37% |
+| Gujarat Pipavav Port Ltd | Industrials | EQUITY | Equity | N/A | 0.37% |
 | Vesuvius India Ltd | Industrials | EQUITY | Equity | N/A | 0.36% |
-| Gujarat Pipavav Port Ltd | Industrials | EQUITY | Equity | N/A | 0.36% |
-| Insecticides (India) Ltd | Materials | EQUITY | Equity | N/A | 0.35% |
-| La Opala RG Ltd | Consumer Discretionary | EQUITY | Equity | N/A | 0.33% |
-| Emami Ltd | Consumer Staples | EQUITY | Equity | N/A | 0.31% |
-| Jupiter Life Line Hospitals Ltd. | Healthcare | EQUITY | Equity | N/A | 0.29% |
-| G R Infraprojects Ltd | Industrials | EQUITY | Equity | N/A | 0.29% |
-| Kei Industries Ltd | Industrials | EQUITY | Equity | N/A | 0.29% |
-| IFGL Refractories Ltd | Industrials | EQUITY | Equity | N/A | 0.27% |
-| Paras Healthcare Ltd. | Healthcare | EQUITY | Equity | N/A | 0.26% |
-| BEML Ltd | Industrials | EQUITY | Equity | N/A | 0.21% |
+| KEC International Ltd | Industrials | EQUITY | Equity | N/A | 0.36% |
+| Insecticides (India) Ltd | Materials | EQUITY | Equity | N/A | 0.36% |
+| Emami Ltd | Consumer Staples | EQUITY | Equity | N/A | 0.35% |
+| La Opala RG Ltd | Consumer Discretionary | EQUITY | Equity | N/A | 0.35% |
+| Ion Exchange (India) Ltd | Industrials | EQUITY | Equity | N/A | 0.33% |
+| IFGL Refractories Ltd | Industrials | EQUITY | Equity | N/A | 0.28% |
+| Kei Industries Ltd | Industrials | EQUITY | Equity | N/A | 0.28% |
+| G R Infraprojects Ltd | Industrials | EQUITY | Equity | N/A | 0.27% |
+| BEML Ltd | Industrials | EQUITY | Equity | N/A | 0.24% |
 | Goodyear India Ltd | Consumer Discretionary | EQUITY | Equity | N/A | 0.21% |
-| Sula Vineyards Ltd | Consumer Staples | EQUITY | Equity | N/A | 0.19% |
-| Carborundum Universal Ltd | Materials | EQUITY | Equity | N/A | 0.17% |
+| Sula Vineyards Ltd | Consumer Staples | EQUITY | Equity | N/A | 0.2% |
+| Triveni Turbine Ltd | Industrials | EQUITY | Equity | N/A | 0.17% |
 | DB Corp Ltd | Industrials | EQUITY | Equity | N/A | 0.17% |
-| Triveni Turbine Ltd | Industrials | EQUITY | Equity | N/A | 0.15% |
+| Carborundum Universal Ltd | Materials | EQUITY | Equity | N/A | 0.16% |
 | Finolex Cables Ltd | Industrials | EQUITY | Equity | N/A | 0.12% |
-| TCI Express Ltd | Industrials | EQUITY | Equity | N/A | 0.06% |
-| Net Payables | Unspecified | CASH | Net Payables | N/A | -0.15% |
+| TCI Express Ltd | Industrials | EQUITY | Equity | N/A | 0.04% |
+| Net Payables | Unspecified | CASH | Net Payables | N/A | -0.08% |
 
 ## Frequently Asked Questions
 ### Q: How to Invest in HDFC Small Cap Fund Direct Growth?
 A: You can easily invest in HDFC Small Cap Fund Direct Growth in a hassle-free manner on Groww. The process is extremely simple, quick and completely paperless. Invest in a few minutes with the following steps: Log on to your Groww account Search for HDFC Small Cap Fund Direct Growth from the search box In order to invest, you will have to complete all the KYC formalities which are completely online and paperless and take a few minutes to complete Once you are done with that, you can start investing in HDFC Small Cap Fund Direct Growth as SIP or lumpsum as per your investment objective and risk tolerance
 
 ### Q: What kind of returns does HDFC Small Cap Fund Direct Growth provide?
-A: The HDFC Small Cap Fund Direct Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 17.87% since its inception.
+A: The HDFC Small Cap Fund Direct Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 17.89% since its inception.
 
 ### Q: How much expense ratio is charged by HDFC Small Cap Fund Direct Growth?
-A: The term Expense Ratio used for HDFC Small Cap Fund Direct Growth or any other mutual fund is the annual charges one needs to pay to the Mutual Fund company for managing your investments in that fund. The Expense Ratio of HDFC Small Cap Fund Direct Growth is 0.79% as of 09 Dec 2026...
+A: The term Expense Ratio used for HDFC Small Cap Fund Direct Growth or any other mutual fund is the annual charges one needs to pay to the Mutual Fund company for managing your investments in that fund. The Expense Ratio of HDFC Small Cap Fund Direct Growth is 0.79% as of 11 Dec 2026...
 
 ### Q: What is the AUM of HDFC Small Cap Fund Direct Growth?
-A: The AUM, short for Assets Under Management of HDFC Small Cap Fund Direct Growth is ₹38,960.36Cr as of 09 Dec 2026.
+A: The AUM, short for Assets Under Management of HDFC Small Cap Fund Direct Growth is ₹40,825.89Cr as of 11 Dec 2026.
 
 ### Q: How to Redeem HDFC Small Cap Fund Direct Growth?
 A: If you want to sell your HDFC Small Cap Fund Direct Growth holdings, go to your holding on the app or web and simply click on it. You will get two options - redeem & invest more; click on redeem and enter your desired amount or if you wish to redeem the entire holding amount then select the 'redeem all' checkbox.
@@ -159,7 +159,7 @@ A: If you want to sell your HDFC Small Cap Fund Direct Growth holdings, go to yo
 A: You can select either SIP or Lumpsum investment of HDFC Small Cap Fund Direct Growth based on your investment objective and risk tolerance.
 
 ### Q: What is the NAV of HDFC Small Cap Fund Direct Growth?
-A: The NAV of HDFC Small Cap Fund Direct Growth is ₹157.90 as of 09 Dec 2026.
+A: The NAV of HDFC Small Cap Fund Direct Growth is ₹156.53 as of 10 Dec 2026.
 
 ### Q: What is the PE and PB ratio of HDFC Small Cap Fund Direct Growth?
 A: The PE ratio ratio of HDFC Small Cap Fund Direct Growth is determined by dividing the market price by its earnings per share and the PB ratio of the same is evaluated by dividing the stock price per share by its book value per share (BVPS).

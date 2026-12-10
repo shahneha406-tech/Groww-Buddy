@@ -2,15 +2,15 @@
   "scheme_id": "hdfc_large_cap",
   "scheme_name": "HDFC Large Cap Fund Direct Growth",
   "url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
-  "scrape_date": "2026-12-09",
+  "scrape_date": "2026-12-10",
   "category": "Equity",
   "risk_level": "Very High",
   "benchmark_name": "NIFTY 100 Total Return Index",
-  "nav": 1294.669,
-  "nav_date": "09-Dec-2026",
+  "nav": 1286.265,
+  "nav_date": "10-Dec-2026",
   "expense_ratio": "1.0",
   "exit_load": "Exit load of 1% if redeemed within 1 year",
-  "aum": 37466.3,
+  "aum": 41863.23,
   "min_investment": 100,
   "min_sip": 100,
   "launch_date": "01-Jan-2013",
@@ -125,15 +125,7 @@
       "sector_name": "Financial",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 10.3
-    },
-    {
-      "company_name": "Bharti Airtel Ltd",
-      "nature_name": "EQUITY",
-      "sector_name": "Technology",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 7.23
+      "corpus_per": 10.36
     },
     {
       "company_name": "HDFC Bank Ltd",
@@ -141,7 +133,15 @@
       "sector_name": "Financial",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 7.17
+      "corpus_per": 8.09
+    },
+    {
+      "company_name": "Bharti Airtel Ltd",
+      "nature_name": "EQUITY",
+      "sector_name": "Technology",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 7.04
     },
     {
       "company_name": "Kotak Mahindra Bank Ltd",
@@ -149,7 +149,7 @@
       "sector_name": "Financial",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 6.7
+      "corpus_per": 6.64
     },
     {
       "company_name": "Titan Company Ltd",
@@ -157,7 +157,7 @@
       "sector_name": "Consumer Discretionary",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 4.88
+      "corpus_per": 4.64
     },
     {
       "company_name": "Torrent Pharmaceuticals Ltd",
@@ -165,7 +165,7 @@
       "sector_name": "Healthcare",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 3.92
+      "corpus_per": 3.93
     },
     {
       "company_name": "Axis Bank Ltd",
@@ -173,15 +173,7 @@
       "sector_name": "Financial",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 3.48
-    },
-    {
-      "company_name": "Repo",
-      "nature_name": "CASH",
-      "sector_name": "Unspecified",
-      "instrument_name": "Repo",
-      "rating": null,
-      "corpus_per": 3.48
+      "corpus_per": 3.56
     },
     {
       "company_name": "Reliance Industries Ltd",
@@ -189,7 +181,7 @@
       "sector_name": "Energy & Utilities",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 3.12
+      "corpus_per": 3.32
     },
     {
       "company_name": "Bajaj Finserv Ltd",
@@ -197,7 +189,7 @@
       "sector_name": "Financial",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 2.93
+      "corpus_per": 2.96
     },
     {
       "company_name": "Zomato Ltd",
@@ -205,7 +197,7 @@
       "sector_name": "Technology",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 2.78
+      "corpus_per": 2.76
     },
     {
       "company_name": "Bajaj Auto Ltd",
@@ -213,15 +205,7 @@
       "sector_name": "Consumer Discretionary",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 2.66
-    },
-    {
-      "company_name": "Infosys Ltd",
-      "nature_name": "EQUITY",
-      "sector_name": "Technology",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 2.61
+      "corpus_per": 2.43
     },
     {
       "company_name": "Lupin Ltd",
@@ -229,7 +213,7 @@
       "sector_name": "Healthcare",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 2.48
+      "corpus_per": 2.33
     },
     {
       "company_name": "Cholamandalam Investment & Finance Company Ltd",
@@ -237,7 +221,7 @@
       "sector_name": "Financial",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 2.22
+      "corpus_per": 2.26
     },
     {
       "company_name": "Ambuja Cements Ltd",
@@ -245,15 +229,7 @@
       "sector_name": "Materials",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 2.07
-    },
-    {
-      "company_name": "Larsen & Toubro Ltd",
-      "nature_name": "EQUITY",
-      "sector_name": "Industrials",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 2.03
+      "corpus_per": 2.09
     },
     {
       "company_name": "Interglobe Aviation Ltd",
@@ -261,15 +237,7 @@
       "sector_name": "Industrials",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 1.95
-    },
-    {
-      "company_name": "NTPC Ltd",
-      "nature_name": "EQUITY",
-      "sector_name": "Energy & Utilities",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 1.88
+      "corpus_per": 2.02
     },
     {
       "company_name": "State Bank of India",
@@ -277,7 +245,15 @@
       "sector_name": "Financial",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 1.83
+      "corpus_per": 1.98
+    },
+    {
+      "company_name": "Larsen & Toubro Ltd",
+      "nature_name": "EQUITY",
+      "sector_name": "Industrials",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 1.97
     },
     {
       "company_name": "Mankind Pharma Ltd.",
@@ -285,7 +261,15 @@
       "sector_name": "Healthcare",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 1.82
+      "corpus_per": 1.79
+    },
+    {
+      "company_name": "NTPC Ltd",
+      "nature_name": "EQUITY",
+      "sector_name": "Energy & Utilities",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 1.79
     },
     {
       "company_name": "Tata Motors Ltd",
@@ -293,7 +277,15 @@
       "sector_name": "Industrials",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 1.81
+      "corpus_per": 1.76
+    },
+    {
+      "company_name": "Repo",
+      "nature_name": "CASH",
+      "sector_name": "Unspecified",
+      "instrument_name": "Repo",
+      "rating": null,
+      "corpus_per": 1.71
     },
     {
       "company_name": "United Spirits Ltd",
@@ -301,7 +293,7 @@
       "sector_name": "Consumer Staples",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 1.7
+      "corpus_per": 1.68
     },
     {
       "company_name": "Max Healthcare Institute Ltd",
@@ -309,23 +301,7 @@
       "sector_name": "Healthcare",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 1.52
-    },
-    {
-      "company_name": "Indusind Bank Ltd",
-      "nature_name": "EQUITY",
-      "sector_name": "Financial",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 1.38
-    },
-    {
-      "company_name": "Tata Consumer Products Ltd",
-      "nature_name": "EQUITY",
-      "sector_name": "Consumer Staples",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 1.38
+      "corpus_per": 1.67
     },
     {
       "company_name": "ICICI Prudential Asset Management Company Ltd.",
@@ -333,7 +309,39 @@
       "sector_name": "Financial",
       "instrument_name": "Equity",
       "rating": null,
+      "corpus_per": 1.58
+    },
+    {
+      "company_name": "Indusind Bank Ltd",
+      "nature_name": "EQUITY",
+      "sector_name": "Financial",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 1.4
+    },
+    {
+      "company_name": "Tata Consumer Products Ltd",
+      "nature_name": "EQUITY",
+      "sector_name": "Consumer Staples",
+      "instrument_name": "Equity",
+      "rating": null,
       "corpus_per": 1.34
+    },
+    {
+      "company_name": "National Stock Exchange Of India Ltd Equity",
+      "nature_name": "EQUITY",
+      "sector_name": "Financial",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 1.24
+    },
+    {
+      "company_name": "Vishal Mega Mart Ltd.",
+      "nature_name": "EQUITY",
+      "sector_name": "Consumer Discretionary",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 1.18
     },
     {
       "company_name": "Havells India Ltd",
@@ -341,7 +349,15 @@
       "sector_name": "Consumer Discretionary",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 1.17
+      "corpus_per": 1.15
+    },
+    {
+      "company_name": "SBI Funds Management Ltd",
+      "nature_name": "EQUITY",
+      "sector_name": "Financial",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 1.1
     },
     {
       "company_name": "Hyundai Motor India Ltd.",
@@ -349,23 +365,7 @@
       "sector_name": "Consumer Discretionary",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 1.12
-    },
-    {
-      "company_name": "Vishal Mega Mart Ltd.",
-      "nature_name": "EQUITY",
-      "sector_name": "Consumer Staples",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 1.11
-    },
-    {
-      "company_name": "Adani Ports and Special Economic Zone Ltd",
-      "nature_name": "EQUITY",
-      "sector_name": "Industrials",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 1.08
+      "corpus_per": 1.04
     },
     {
       "company_name": "Eicher Motors Ltd",
@@ -373,7 +373,31 @@
       "sector_name": "Consumer Discretionary",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 0.99
+      "corpus_per": 1
+    },
+    {
+      "company_name": "Adani Ports and Special Economic Zone Ltd",
+      "nature_name": "EQUITY",
+      "sector_name": "Industrials",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.97
+    },
+    {
+      "company_name": "Infosys Ltd",
+      "nature_name": "EQUITY",
+      "sector_name": "Technology",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.95
+    },
+    {
+      "company_name": "Swiggy Ltd.",
+      "nature_name": "EQUITY",
+      "sector_name": "Technology",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.92
     },
     {
       "company_name": "SRF Ltd",
@@ -384,20 +408,12 @@
       "corpus_per": 0.87
     },
     {
-      "company_name": "Swiggy Ltd.",
-      "nature_name": "EQUITY",
-      "sector_name": "Technology",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 0.87
-    },
-    {
       "company_name": "TATA CAPITAL LIMITED EQ",
       "nature_name": "EQUITY",
       "sector_name": "Financial",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 0.7
+      "corpus_per": 0.86
     },
     {
       "company_name": "Dabur India Ltd",
@@ -413,7 +429,15 @@
       "sector_name": "Consumer Discretionary",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 0.6
+      "corpus_per": 0.66
+    },
+    {
+      "company_name": "Bharat Petroleum Corporation Ltd",
+      "nature_name": "EQUITY",
+      "sector_name": "Energy & Utilities",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.66
     },
     {
       "company_name": "CG Power & Industrial Solutions Ltd",
@@ -421,31 +445,15 @@
       "sector_name": "Industrials",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 0.58
+      "corpus_per": 0.53
     },
     {
-      "company_name": "SBI Funds Management Ltd",
+      "company_name": "Hitachi Energy India Ltd",
       "nature_name": "EQUITY",
-      "sector_name": "Financial",
+      "sector_name": "Industrials",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 0.58
-    },
-    {
-      "company_name": "Jio Platforms Ltd",
-      "nature_name": "EQUITY",
-      "sector_name": "Technology",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 0.51
-    },
-    {
-      "company_name": "GOVERNMENT OF INDIA 36185 GOI 07JL40 6.68 FV RS 100",
-      "nature_name": "DEBT",
-      "sector_name": "Entities",
-      "instrument_name": "GOI Securities",
-      "rating": null,
-      "corpus_per": 0.5
+      "corpus_per": 0.52
     },
     {
       "company_name": "Bharat Electronics Ltd",
@@ -453,7 +461,23 @@
       "sector_name": "Industrials",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 0.44
+      "corpus_per": 0.49
+    },
+    {
+      "company_name": "GOVERNMENT OF INDIA 36185 GOI 07JL40 6.68 FV RS 100",
+      "nature_name": "DEBT",
+      "sector_name": "Entities",
+      "instrument_name": "GOI Securities",
+      "rating": null,
+      "corpus_per": 0.45
+    },
+    {
+      "company_name": "Jio Platforms Ltd",
+      "nature_name": "EQUITY",
+      "sector_name": "Technology",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.45
     },
     {
       "company_name": "DLF Ltd",
@@ -461,7 +485,7 @@
       "sector_name": "Real Estate",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 0.39
+      "corpus_per": 0.41
     },
     {
       "company_name": "Tata Motors Ltd",
@@ -469,7 +493,7 @@
       "sector_name": "Consumer Discretionary",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 0.38
+      "corpus_per": 0.33
     },
     {
       "company_name": "Billionbrains Garage Ventures Ltd.",
@@ -477,7 +501,7 @@
       "sector_name": "Financial",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 0.3
+      "corpus_per": 0.31
     },
     {
       "company_name": "Cummins India Ltd",
@@ -485,15 +509,7 @@
       "sector_name": "Industrials",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 0.27
-    },
-    {
-      "company_name": "National Stock Exchange Of India Ltd Equity",
-      "nature_name": "EQUITY",
-      "sector_name": "Financial",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 0.25
+      "corpus_per": 0.24
     },
     {
       "company_name": "Net Payables",
@@ -501,7 +517,7 @@
       "sector_name": "Unspecified",
       "instrument_name": "Net Payables",
       "rating": null,
-      "corpus_per": -0.05
+      "corpus_per": -0.1
     }
   ],
   "faqs": [
@@ -511,15 +527,15 @@
     },
     {
       "question": "What kind of returns does HDFC Large Cap Fund Direct Growth provide?",
-      "answer": "The HDFC Large Cap Fund Direct Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 13.22% since its inception."
+      "answer": "The HDFC Large Cap Fund Direct Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 13.23% since its inception."
     },
     {
       "question": "How much expense ratio is charged by HDFC Large Cap Fund Direct Growth?",
-      "answer": "The term Expense Ratio used for HDFC Large Cap Fund Direct Growth or any other mutual fund is the annual charges one needs to pay to the Mutual Fund company for managing your investments in that fund. The Expense Ratio of HDFC Large Cap Fund Direct Growth is 1.00% as of 09 Dec 2026..."
+      "answer": "The term Expense Ratio used for HDFC Large Cap Fund Direct Growth or any other mutual fund is the annual charges one needs to pay to the Mutual Fund company for managing your investments in that fund. The Expense Ratio of HDFC Large Cap Fund Direct Growth is 1.00% as of 11 Dec 2026..."
     },
     {
       "question": "What is the AUM of HDFC Large Cap Fund Direct Growth?",
-      "answer": "The AUM, short for Assets Under Management of HDFC Large Cap Fund Direct Growth is ₹37,466.30Cr as of 09 Dec 2026."
+      "answer": "The AUM, short for Assets Under Management of HDFC Large Cap Fund Direct Growth is ₹41,863.23Cr as of 11 Dec 2026."
     },
     {
       "question": "How to Redeem HDFC Large Cap Fund Direct Growth?",
@@ -531,7 +547,7 @@
     },
     {
       "question": "What is the NAV of HDFC Large Cap Fund Direct Growth?",
-      "answer": "The NAV of HDFC Large Cap Fund Direct Growth is ₹1,294.67 as of 09 Dec 2026."
+      "answer": "The NAV of HDFC Large Cap Fund Direct Growth is ₹1,286.27 as of 10 Dec 2026."
     },
     {
       "question": "What is the PE and PB ratio of HDFC Large Cap Fund Direct Growth?",
